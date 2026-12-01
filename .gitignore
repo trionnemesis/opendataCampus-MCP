@@ -11,3 +11,12 @@ venv/
 .ruff_cache/
 *.sqlite
 *.db
+
+# Secrets 與本機環境檔。本專案的 EduMarket adapter 以 EDUMARKET_API_KEY
+# 環境變數帶入 API key(src/opendata_campus_mcp/adapters/edumarket.py),
+# 開發者本機常以 .env 承載;未列入 ignore 時一個 `git add -A` 就會提交上去。
+# 兩個姊妹專案(g0VMCP / healthcare-opendata-mcp)已採同一設定。
+# .env.example 刻意保留為可提交的範本。
+.env
+.env.*
+!.env.example
